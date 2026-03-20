@@ -17,7 +17,7 @@ public class Pattern2 {
 				 else {
 					 System.out.print(" ");
 				 }
-			 
+				 for (int u=1; u<=2*i-1;u++)
 		 	}
 			 System.out.println();
 		}
